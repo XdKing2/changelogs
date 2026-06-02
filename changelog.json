@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "title": "New Site Launch",
+  "updates": {
+    "Update": "Brand new streaming site is live!",
+    "Changes": "- Fresh UI design\n- Fast movie search\n- API fully integrated\n- Mobile responsive",
+    "Coming_Soon": "User accounts, watchlists, recommendations"
+  }
+}
